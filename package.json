@@ -1,0 +1,30 @@
+{
+  "name": "backstage-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server providing comprehensive Backstage knowledge for plugin development",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "docker:build": "docker build -t backstage-mcp-server .",
+    "docker:run": "docker run --name backstage-mcp-server backstage-mcp-server",
+    "docker:compose:up": "docker-compose up -d",
+    "docker:compose:down": "docker-compose down",
+    "docker:compose:logs": "docker-compose logs -f",
+    "docker:compose:web": "docker-compose --profile web up -d",
+    "docker:push": "docker tag backstage-mcp-server:latest your-registry/backstage-mcp-server:latest && docker push your-registry/backstage-mcp-server:latest"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
