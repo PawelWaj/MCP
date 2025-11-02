@@ -3,6 +3,10 @@ The MCP server is essentially a complete Backstage consultant in your developmen
 
 A comprehensive Model Context Protocol (MCP) server providing extensive knowledge about Backstage for plugin development and customization.
 
+<a href="https://glama.ai/mcp/servers/@PawelWaj/MCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@PawelWaj/MCP/badge" alt="Backstage Server MCP server" />
+</a>
+
 ## Features
 
 This MCP server provides access to:
